@@ -4,7 +4,7 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width,initial-scale=1" />
 		<meta name="theme-color" content="#f7f5ef" />
-		<title>ZekamonGO</title>
+		<title>PersonalGacha</title>
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link
@@ -1454,7 +1454,7 @@
 				<section class="main-col">
 					<div class="hero">
 						<div class="eyebrow">YOUR PERSONAL GACHA</div>
-						<h1 id="pageTitle">ZekamonGO</h1>
+						<h1 id="pageTitle">PersonalGacha</h1>
 						<img id="pageTitleImage" class="hero-title-image" alt="페이지 제목 이미지">
 					</div>
 					<div class="machine-stage">
@@ -1798,7 +1798,7 @@
 				const storedPageSettings = JSON.parse(localStorage.getItem("gachaStudioPageSettings"));
 				if (storedPageSettings) pageSettings = { ...pageSettings, ...storedPageSettings };
 			} catch {}
-			if (!pageSettings.title) pageSettings.title = $("#pageTitle").innerText || "ZekamonGO";
+			if (!pageSettings.title) pageSettings.title = $("#pageTitle").innerText || "PersonalGacha";
 			function applyPageSettings() {
 				const title = $("#pageTitle");
 				title.textContent = pageSettings.title;
